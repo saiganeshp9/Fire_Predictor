@@ -1,0 +1,26 @@
+<html>
+<body>
+    <div class = "login">
+        <h1> FWI Prediction App</h1>
+
+        <form action = "{{url_for('predict_datapoint')}}" method = "post">
+         <input type="number" step="any" name = "Temperature" placeholder = "Temperature" required="required"/> <br>
+            <input type="number" step="any" name = "RH" placeholder = "RH" required="required"/> <br>
+            <input type="number" step="any" name = "Ws" placeholder = "Ws" required="required"/> <br>
+            <input type="number" step="any" name = "Rain" placeholder = "Rain" required="required"/> <br> 
+            <input type="number" step="any" name = "FFMC" placeholder = "FFMC" required="required"/> <br>
+            <input type="number" step="any" name = "DMC" placeholder = "DMC" required="required"/> <br>
+            <input type="number" step="any" name = "ISI" placeholder = "ISI" required="required"/> <br>
+            <select name = "Classes" required="required">
+                <option value="">Select Classes</option>
+                <option value="1">Fire</option>
+                <option value="0">Not Fire</option>
+            </select> <br>
+            <input type="number" step="any" name = "Region" placeholder = "Region" required="required"/> <br> 
+
+            <button type = "submit" class = "btn btn-primary btn-block btn-large"> Predict </button>
+            </form>
+        <h2> The Fwi prediction is {{result}}</h2>
+    </div>
+</body>
+</html>
